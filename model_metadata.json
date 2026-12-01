@@ -1,0 +1,10 @@
+{
+  "selected_model": "Logistic Regression",
+  "classes": [
+    "genuine",
+    "phishing",
+    "spam"
+  ],
+  "vocabulary_size": 25000,
+  "trained_at_utc": "2026-11-26T04:16:49.825724+00:00"
+}
